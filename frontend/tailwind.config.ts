@@ -3,6 +3,21 @@ export default {
   darkMode: ['class'],
   content: ['./index.html', './src/**/*.{ts,tsx}'],
   theme: {
+    fontSize: {
+      xs: ['0.59rem', { lineHeight: '0.88rem' }],
+      sm: ['0.71rem', { lineHeight: '1.06rem' }],
+      base: ['0.88rem', { lineHeight: '1.3rem' }],
+      lg: ['1.06rem', { lineHeight: '1.59rem' }],
+      xl: ['1.24rem', { lineHeight: '1.88rem' }],
+      '2xl': ['1.42rem', { lineHeight: '2.24rem' }],
+      '3xl': ['1.71rem', { lineHeight: '2.59rem' }],
+      '4xl': ['2.24rem', { lineHeight: '2.88rem' }],
+      '5xl': ['2.82rem', { lineHeight: '3.35rem' }],
+      '6xl': ['3.35rem', { lineHeight: '4.12rem' }],
+      '7xl': ['4.12rem', { lineHeight: '4.94rem' }],
+      '8xl': ['5.18rem', { lineHeight: '6.18rem' }],
+      '9xl': ['6.18rem', { lineHeight: '7.41rem' }],
+    },
     container: {
       center: true,
       padding: '2rem',
