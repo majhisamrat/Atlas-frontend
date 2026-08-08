@@ -4,8 +4,16 @@ const getStoredAuthToken = () => {
   return localStorage.getItem('access_token') ?? localStorage.getItem('token') ?? '';
 };
 
+const getApiBaseURL = () => {
+  const apiUrl = import.meta.env.VITE_API_URL;
+  if (apiUrl) {
+    return `${apiUrl}/api/v1`;
+  }
+  return '/api/v1';
+};
+
 export const apiClient = axios.create({
-  baseURL: '/api/v1',
+  baseURL: getApiBaseURL(),
 });
 
 apiClient.interceptors.request.use((config) => {
