@@ -56,16 +56,16 @@
     @apply border-border;
   }
   html {
-    font-size: 18px;
+    font-size: 12px;
   }
   @media (min-width: 1440px) {
     html {
-      font-size: 19px;
+      font-size: 13px;
     }
   }
   @media (min-width: 1920px) {
     html {
-      font-size: 19px;
+      font-size: 13px;
     }
   }
   body {
